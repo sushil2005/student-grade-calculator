@@ -1,0 +1,6 @@
+{
+  "name": "Student Grade Calculator",
+  "description": "A clean, minimal Student Grade Calculator built with HTML, CSS, Vanilla JavaScript, and Python 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
